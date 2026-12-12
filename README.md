@@ -303,6 +303,12 @@ flowchart LR
 - **ヒューマンインタフェースシンポジウム2026**：対話発表「馬アバタ走行体験のための手を用いたVRロコモーションシステム」（第一著者・発表者，発表番号 1T-D16W）で**優秀プレゼンテーション賞（参加者による一般投票）**を受賞しました（[受賞者一覧](https://jp.his.gr.jp/symposium/award2026/)）．論文，ポスター，事前広告動画（紹介動画）は主に私が作成しました．
 - **VRST 2026**（ACM Symposium on Virtual Reality Software and Technology）：Demo 論文「[A Seated Hand-Tapping Locomotion Technique for Running Horse Avatar Embodiment](https://doi.org/10.1145/3822517.3849971)」（第二著者）．発表者ではありませんが，デモの展示と運営に参加しました．
 
+**VRST 2026 紹介動画**
+
+[![HandSlapRace 紹介動画](https://img.youtube.com/vi/u5EfP--aonc/hqdefault.jpg)](https://youtu.be/u5EfP--aonc)
+
+画像をクリックするとYouTubeで動画を視聴できます．
+
 <details>
 <summary>著者と書誌情報</summary>
 
